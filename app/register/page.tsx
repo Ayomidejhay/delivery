@@ -266,6 +266,7 @@ import {
   ArrowRight,
   Compass,
   AlertCircle,
+  Briefcase,
 } from "lucide-react";
 
 const registerSchema = z.object({
@@ -300,44 +301,56 @@ export default function RegisterPage() {
 
       {/* ── Left Branding Panel ── */}
       <div className="hidden lg:flex lg:w-[44%] relative flex-col justify-between p-10 overflow-hidden auth-brand-panel text-white">
-        <div className="pointer-events-none absolute -top-20 -left-20 w-72 h-72 rounded-full bg-blue-500/18 blur-[80px]" />
-        <div className="pointer-events-none absolute -bottom-20 -right-16 w-64 h-64 rounded-full bg-blue-400/12 blur-[80px]" />
+        {/* Ambient glows */}
+        <div className="pointer-events-none absolute -top-20 -left-20 w-72 h-72 rounded-full bg-blue-500/10 blur-[80px]" />
+        <div className="pointer-events-none absolute -bottom-20 -right-16 w-64 h-64 rounded-full bg-blue-400/8 blur-[80px]" />
 
+        {/* Logo and Brand */}
         <div className="relative z-10 flex items-center gap-3">
-          <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-blue-500/15 border border-blue-500/25 backdrop-blur-sm">
-            <ShieldCheck className="w-[18px] h-[18px] text-blue-400" />
+          <div className="flex items-center justify-center w-[38px] h-[38px] rounded-xl bg-white text-black shadow-sm flex-shrink-0">
+            <Briefcase className="w-5 h-5 text-slate-800" />
           </div>
-          <span className="text-[17px] font-bold tracking-tight">
-            Apex<span className="text-blue-400">Portal</span>
-          </span>
+          <div>
+            <span className="text-[18px] font-bold tracking-tight text-white block leading-none">
+              ApexPortal
+            </span>
+            <span className="text-[8px] font-bold tracking-[0.15em] text-white/40 uppercase mt-1 block">
+              BAGGAGE, DELIVERED.
+            </span>
+          </div>
         </div>
 
-        <div className="relative z-10 max-w-sm">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold bg-blue-500/10 border border-blue-500/20 text-blue-300 mb-5">
-            <Building className="w-3 h-3" /> Corporate Account Sign Up
+        {/* Hero copy */}
+        <div className="relative z-10 max-w-[270px] my-auto pt-8">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-bold bg-white/10 border border-white/15 text-white/90 uppercase tracking-wider mb-5">
+            <span className="w-1.5 h-1.5 rounded-full bg-[var(--green-text)] animate-pulse" />
+            Partner Network
           </div>
-          <h1 className="text-[28px] font-bold leading-[1.2] tracking-tight text-white mb-4">
-            Join the ApexGlobal commercial network.
+          <h1 className="text-[34px] font-light leading-[1.15] tracking-tight text-white mb-4">
+            Grow your reach.<br />
+            <span className="text-blue-400 font-semibold">Let&apos;s deliver together.</span>
           </h1>
-          <p className="text-[13px] text-white/50 leading-relaxed mb-8">
-            Create your company account, complete the corporate profile checklist, and submit for
-            fast review. Gain immediate access to tracking, invoicing, and logistics.
+          <p className="text-[13px] text-white/50 leading-relaxed">
+            Register your company to join our logistics network. Gain immediate access to automated courier coordination, dispatch tracking, and central dashboard tools.
           </p>
-          <div className="flex gap-8 border-t border-white/8 pt-7">
-            <div>
-              <p className="text-[22px] font-bold text-white">10k+</p>
-              <p className="text-[10px] text-white/35 uppercase tracking-wider mt-1">Active Partners</p>
-            </div>
-            <div>
-              <p className="text-[22px] font-bold text-white">24/7</p>
-              <p className="text-[10px] text-white/35 uppercase tracking-wider mt-1">Support Ops</p>
-            </div>
-          </div>
         </div>
 
-        <div className="relative z-10 flex items-center gap-2 text-[11px] text-white/25">
-          <Compass className="w-3.5 h-3.5" />
-          <span>Powered by ApexGlobal Logistics Network</span>
+        {/* Stats card at bottom */}
+        <div className="relative z-10 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 flex items-center justify-between mt-auto">
+          <div className="flex-1 text-center">
+            <p className="text-[18px] font-bold text-white tracking-tight">240+</p>
+            <p className="text-[9px] font-bold tracking-wider text-white/40 uppercase mt-0.5">Cities</p>
+          </div>
+          <div className="w-px h-8 bg-white/10" />
+          <div className="flex-1 text-center">
+            <p className="text-[18px] font-bold text-white tracking-tight">99.8%</p>
+            <p className="text-[9px] font-bold tracking-wider text-white/40 uppercase mt-0.5">On-Time</p>
+          </div>
+          <div className="w-px h-8 bg-white/10" />
+          <div className="flex-1 text-center">
+            <p className="text-[18px] font-bold text-white tracking-tight">24/7</p>
+            <p className="text-[9px] font-bold tracking-wider text-white/40 uppercase mt-0.5">Tracking</p>
+          </div>
         </div>
       </div>
 

@@ -327,7 +327,10 @@ body {
 
 /* Branding panel left-side gradient (auth pages) */
 .auth-brand-panel {
-  background: linear-gradient(145deg, #0f1e4a 0%, #0a0f2e 50%, #030712 100%);
+  background: linear-gradient(to right, rgba(7, 9, 26, 0.9) 0%, rgba(7, 9, 26, 0.4) 50%, rgba(7, 9, 26, 0.05) 100%), url('/login-bg.jpg');
+  background-size: cover;
+  background-position: 70% center;
+  background-repeat: no-repeat;
 }
 
 /* Status badge variants */
